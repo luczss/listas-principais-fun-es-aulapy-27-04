@@ -9,11 +9,18 @@ print(lista[2])
 print(lista[3])
 print(lista[4])
 
+#apaga o indice todo e se nao passar nada apaga a ultima posição
 lista.pop(2)
 print(lista)
 
 lista.append(66)
 print(lista)
+"""
+"""
+#usando for
+nomes=['paulo', 'ana','pedro','maria']
+for item in nomes:
+    print(item)
 """
 """
 numero = []
@@ -93,4 +100,10 @@ lista1 = [4, 7, 8, 3]
 lista2 = [3, 4]
 lista3 = lista1 + lista2
 print(lista3)
+"""
+"""
+#matriz (lista de caracter)
+nomes=['allen','andre','maria','ana']
+for item in nomes[0]:
+    print(item)
 """
